@@ -25,6 +25,8 @@ def validate(text):
         raise ValueError("entry must mention TODO")
     if "lunch" not in text:
         raise ValueError("entry must mention lunch")
+    if text != text.strip():
+        raise ValueError("entry must not have leading or trailing whitespace")
     return text
 
 
